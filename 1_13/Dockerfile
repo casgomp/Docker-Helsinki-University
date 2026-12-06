@@ -1,0 +1,19 @@
+FROM golang:1.27
+
+WORKDIR /usr/src/app
+
+COPY go.mod go.sum ./
+
+RUN go mod download
+
+COPY . .
+
+RUN go build
+
+RUN go test ./...
+
+ENV PORT=8080 REQUEST_ORIGIN=https://example.com
+
+EXPOSE 8080
+
+CMD ["./server"]
