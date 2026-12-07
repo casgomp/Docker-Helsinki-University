@@ -1,0 +1,19 @@
+I chose Render as my cloud platform. 
+
+I created a new project, and a new (web)service. 
+
+For this web service I specified I wanted the build source 
+to be the github repository where I keep the exercises to 
+chapter 2 of this course. 
+
+Then I selected 1_12 as the root repo which is the folder 
+for the frontend exercise which is the one I chose to serve. 
+
+Then I added an environment variable PORT=5001 so Render knows
+where to forward requests inside the container.
+
+Lastly, I deployed the web service.
+
+Here's the link: 
+
+https://docker-helsinki-university.onrender.com/
